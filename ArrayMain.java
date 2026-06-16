@@ -1,8 +1,8 @@
 import java.util.Scanner;
 
 public class ArrayMain {
-        Scanner sc = new Scanner(System.in);
-        int [] getArray() {
+     static int [] getArray() {
+         Scanner sc = new Scanner(System.in);
             System.out.print("Enter the size of the array: ");
             int n = sc.nextInt();
             int[] arr = new int[n];
